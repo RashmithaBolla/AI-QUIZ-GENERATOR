@@ -246,4 +246,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 <p align="center">
   Made with ❤️ using Flask and OpenRouter
-</p>
+</p>"# AI-QUIZ-GENERATOR" 
